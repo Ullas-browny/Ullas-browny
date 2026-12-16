@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Animated gradient art">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06070d"/>
+      <stop offset="1" stop-color="#0a0a18"/>
+    </linearGradient>
+    <radialGradient id="teal"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.55"/><stop offset="0.45" stop-color="#0d9488" stop-opacity="0.22"/><stop offset="1" stop-color="#0d9488" stop-opacity="0"/></radialGradient>
+    <radialGradient id="violet"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.5"/><stop offset="0.45" stop-color="#7c3aed" stop-opacity="0.2"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <radialGradient id="warm"><stop offset="0" stop-color="#fda4af" stop-opacity="0.34"/><stop offset="0.5" stop-color="#e11d48" stop-opacity="0.12"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#c4b5fd" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#fda4af" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="440"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="440" fill="url(#base)"/>
+  <g clip-path="url(#frame)">
+    <circle cx="250" cy="430" r="470" fill="url(#teal)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;150 -50;0 0" dur="48s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1010" cy="10" r="480" fill="url(#violet)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-160 60;0 0" dur="56s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.8;1" dur="28s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="470" r="380" fill="url(#warm)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-110 -40;0 0" dur="52s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- one slow arc -->
+    <g transform="translate(600 220)" fill="none">
+      <circle r="168" stroke="#ffffff" stroke-opacity="0.10"/>
+      <circle r="168" stroke="url(#horizon)" stroke-width="1.6" stroke-dasharray="180 876" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
+      </circle>
+      <g>
+        <circle cx="168" cy="0" r="3.5" fill="#e9d5ff"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
+      </g>
+      <circle r="3" fill="#ffffff" opacity="0.8">
+        <animate attributeName="opacity" values="0.45;0.9;0.45" dur="12s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- horizon line, breathing -->
+    <rect x="140" y="219" width="920" height="1" fill="url(#horizon)">
+      <animate attributeName="opacity" values="0.35;0.8;0.35" dur="16s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- five quiet particles -->
+    <g fill="#ffffff">
+      <circle cx="210" cy="110" r="1.6"><animate attributeName="opacity" values="0.1;0.65;0.1" dur="14s" repeatCount="indefinite"/></circle>
+      <circle cx="430" cy="80" r="1.3"><animate attributeName="opacity" values="0.55;0.12;0.55" dur="17s" repeatCount="indefinite"/></circle>
+      <circle cx="790" cy="120" r="1.5"><animate attributeName="opacity" values="0.12;0.6;0.12" dur="15s" repeatCount="indefinite"/></circle>
+      <circle cx="980" cy="320" r="1.4"><animate attributeName="opacity" values="0.5;0.1;0.5" dur="18s" repeatCount="indefinite"/></circle>
+      <circle cx="320" cy="340" r="1.3"><animate attributeName="opacity" values="0.1;0.55;0.1" dur="16s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+</svg>
